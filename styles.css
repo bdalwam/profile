@@ -383,7 +383,7 @@ main,footer,.site-header{position:relative;z-index:1}
 
 /* more builds */
 .more{padding:clamp(36px,6vw,70px) 0 clamp(20px,3vw,40px)}
-.more-title{font-size:clamp(1.5rem,4.4vw,2.6rem);margin-bottom:clamp(14px,2vw,24px)}
+.more-title{font-size:clamp(1.5rem,4.4vw,2.6rem);margin-bottom:clamp(14px,2vw,24px);color:var(--on-deep)}
 .rows{display:grid;gap:10px}
 .row a{
   display:flex;align-items:center;gap:14px;padding:12px;border-radius:18px;
@@ -398,7 +398,7 @@ main,footer,.site-header{position:relative;z-index:1}
 .row-text em{font-style:normal;font-size:.76rem;color:var(--ink-soft);line-height:1.6}
 .row-arrow{color:var(--ink-faint);font-size:1rem;transition:transform .3s,color .3s}
 .row a:hover .row-arrow{transform:translate(2px,-2px);color:var(--ink)}
-.more-note{margin-top:16px;font-size:.74rem;color:var(--ink-faint)}
+.more-note{margin-top:16px;font-size:.74rem;color:var(--on-deep-soft)}
 
 /* ── education ── */
 .education{background:var(--canvas);padding:clamp(20px,4vw,40px) 0 clamp(60px,9vw,110px)}
